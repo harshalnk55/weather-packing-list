@@ -1,0 +1,174 @@
+.app {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.app > h1 {
+  font-size: clamp(2.25rem, 8vw, 3.25rem);
+  letter-spacing: 0.01em;
+}
+
+.lead {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
+/* Search */
+.search {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.75rem 0 1rem;
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 0.6rem;
+}
+
+.search input::placeholder {
+  color: var(--muted);
+}
+
+.search button {
+  padding: 0.7rem 1.1rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--on-accent);
+  background: var(--accent);
+  border: 0;
+  border-radius: 0.6rem;
+  cursor: pointer;
+}
+
+.search button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin: -0.25rem 0 1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.error {
+  margin-bottom: 1rem;
+  color: var(--danger);
+  font-weight: 500;
+}
+
+.empty {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  color: var(--muted);
+  background: var(--soft);
+  border: 1.5px dashed var(--line);
+  border-radius: 0.9rem;
+}
+
+/* Trip card */
+.trip {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 1rem;
+}
+
+.trip-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.trip-head h2 {
+  font-size: clamp(1.75rem, 6vw, 2.25rem);
+  letter-spacing: -0.02em;
+}
+
+.trip-condition {
+  margin-top: 0.25rem;
+  color: var(--muted);
+}
+
+.trip-temp {
+  font-family: var(--heading);
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.trip-temp span {
+  margin-left: 0.1rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* Progress */
+.progress {
+  margin: 1.25rem 0 0.75rem;
+}
+
+.progress-bar {
+  height: 0.5rem;
+  overflow: hidden;
+  background: var(--line);
+  border-radius: 999px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--strap);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.progress-label {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Checklist */
+.checklist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.checklist li + li {
+  border-top: 1px solid var(--line);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  cursor: pointer;
+}
+
+.item input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.item.packed span {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--strap);
+  text-decoration-thickness: 2px;
+}
